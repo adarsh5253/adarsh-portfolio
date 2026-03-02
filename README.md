@@ -6,7 +6,7 @@ Built with React, TypeScript, Tailwind CSS & Vite
 
 🌐 Live Website
 
-🔗 Live Demo: https://your-vercel-link.vercel.app
+🔗 Live Demo: https://adarsh-portfolio-inky.vercel.app/
 
 🔗 GitHub Repo: https://github.com/adarsh5253/adarsh-portfolio
 
