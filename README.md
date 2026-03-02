@@ -1,73 +1,99 @@
-# Welcome to your Lovable project
+:
+🚀 Adarsh Tiwari – Developer Portfolio 
 
-## Project info
+Modern Full Stack & Android Developer Portfolio
+Built with React, TypeScript, Tailwind CSS & Vite
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+🌐 Live Website
 
-## How can I edit this code?
+🔗 Live Demo: https://your-vercel-link.vercel.app
 
-There are several ways of editing your application.
+🔗 GitHub Repo: https://github.com/adarsh5253/adarsh-portfolio
 
-**Use Lovable**
+👨‍💻 About Me
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Hi, I'm Adarsh Tiwari, a Computer Science & Engineering student passionate about:
 
-Changes made via Lovable will be committed automatically to this repo.
+🚀 Full Stack Web Development
 
-**Use your preferred IDE**
+📱 Android Development
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+🤖 AI & Intelligent Systems
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+🎨 Modern UI/UX Design
 
-Follow these steps:
+This portfolio showcases my projects, skills, and technical expertise.
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+🛠 Tech Stack
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+⚡ Vite
 
-# Step 3: Install the necessary dependencies.
-npm i
+⚛ React
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+🟦 TypeScript
+
+🎨 Tailwind CSS
+
+🧩 shadcn/ui
+
+🎞 Framer Motion
+
+📂 Features
+
+🌙 Dark / Light Mode
+
+📱 Fully Responsive Design
+
+🎨 Modern UI Components
+
+📊 Interactive Sections
+
+📬 Contact Form
+
+⚡ Fast Performance (Vite Powered)
+
+🖥 Installation (Run Locally)
+# Clone repository
+git clone https://github.com/adarsh5253/adarsh-portfolio.git
+
+# Go into folder
+cd adarsh-portfolio
+
+# Install dependencies
+npm install
+
+# Start development server
 npm run dev
-```
 
-**Edit a file directly in GitHub**
+App runs at:
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+http://localhost:8080
+📦 Build for Production
+npm run build
 
-**Use GitHub Codespaces**
+Production files will be generated inside:
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+dist/
+🚀 Deployment
 
-## What technologies are used for this project?
+This project can be deployed easily using:
 
-This project is built with:
+Vercel (Recommended)
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Netlify
 
-## How can I deploy this project?
+GitHub Pages
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+📧 Contact
 
-## Can I connect a custom domain to my Lovable project?
+📩 Email: your-email@gmail.com
 
-Yes, you can!
+🔗 LinkedIn: https://linkedin.com/in/adarsh-tiwari-424a45315
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+💻 GitHub: https://github.com/adarsh5253
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+📜 License
+
+This project is open-source and available under the MIT License.
+
+✨ Designed & Developed by Adarsh Tiwari
